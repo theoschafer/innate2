@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+
+# ReplicaCAD (large dataset; re-download on GPU instance if needed)
+habitat-data/replica_cad
+habitat-data/replica_cad_baked_lighting
+habitat-data/versioned_data/replica_cad_dataset
+habitat-data/versioned_data/replica_cad_baked_lighting

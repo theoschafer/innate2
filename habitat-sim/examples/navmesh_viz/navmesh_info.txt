@@ -1,0 +1,27 @@
+=== Navmesh & robot dimensions ===
+
+Robot dimensions used in our code (reach_object_*, map_utils):
+  AgentConfiguration default height: 1.5 m
+  AgentConfiguration default radius: 0.1 m
+  (We do not set these explicitly; Habitat uses the above defaults.)
+
+Loaded navmesh (from .navmesh file):
+  Bounds: lo=Vector(-6.84589, -2.80054, -11.1543), hi=Vector(10.6496, 9.76956, 4.10907)
+  Navigable area (m²): 186.36642456054688
+  Navmesh was built with agent_height: 1.5 m, agent_radius: 0.10000000149011612 m
+  -> Matches our agent defaults.
+
+How the occupancy (topdown) map is generated:
+  - PathFinder.get_topdown_view(meters_per_pixel, height, eps=0.5)
+  - For each grid cell (x, z) at the given height, the pathfinder checks
+    isNavigable((x, height, z), maxYDelta=eps). So a cell is navigable (white)
+    if there is a point on the navmesh within eps m vertically (default 0.5 m)
+    and within 1e-2 m in the x-z plane.
+  - So the map is a horizontal slice at `height` with ±eps vertical slack.
+  - The same navmesh is used for pathfinding and for this map => consistent.
+
+Saved binary topdown at height=-2.80 m -> navmesh_topdown_height_-2.80m_eps0.5.png
+Saved binary topdown at height=-2.30 m -> navmesh_topdown_height_-2.30m_eps0.5.png
+Saved binary topdown at height=1.00 m -> navmesh_topdown_height_1.00m_eps0.5.png
+Saved binary topdown at height=4.88 m -> navmesh_topdown_height_4.88m_eps0.5.png
+Saved island view (floor height) -> navmesh_islands_height_-2.80m.png (each color = one connected region)

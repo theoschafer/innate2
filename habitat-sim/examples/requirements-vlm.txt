@@ -1,0 +1,6 @@
+# Optional deps for VLM-based language navigation (reach_object_*_vlm*.py, reach_object_run_vlm.py)
+# Install: pip install -r requirements-vlm.txt
+transformers>=4.45.0
+accelerate
+torch
+# Qwen2.5-VL may require: pip install qwen-vl-utils (if needed by the model)

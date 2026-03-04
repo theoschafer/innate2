@@ -1,0 +1,52 @@
+Environment 1
+
+/Users/theo/Documents/innate2/habitat-data/hm3d_example/hm3d-example-habitat-v0.2/00337-CFVBbU9Rsyb/CFVBbU9Rsyb.basis.glb
+
+laundry machine start position 
+position: [ 8.640756  -2.5664654 -2.4346972] | rotation: quaternion(0.258819073438644, 0, -0.965925872325897, 0)
+laundry machine
+position: [ 7.424249  -2.5664654 -4.291747 ] | rotation: quaternion(-0.866025447845459, 0, -0.499999940395355, 0)
+
+
+kitchen/living room standing lamp start positon
+position: [ 1.100693  -2.5664654 -5.932294 ] | rotation: quaternion(-1, 0, 4.61935997009277e-07, 0)
+kitchen/living room standing lamp
+position: [ 9.1906860e-03 -2.5664654e+00 -1.0389826e+01] | rotation: quaternion(0.707107126712799, 0, 0.707106471061707, 0)
+
+bedroom lamp start positon 
+position: [ 3.1072633 -2.5664654 -6.7558475] | rotation: quaternion(-0.965925693511963, 0, 0.25881952047348, 0)
+bedroom lamp
+position: [ 5.4397955 -2.5664654 -7.3808455] | rotation: quaternion(-1, 0, 4.61936025430987e-07, 0)
+
+#####################
+Environment 2
+
+/Users/theo/Documents/innate2/habitat-data/hm3d_example/hm3d-example-habitat-v0.2/00770-NBg5UqG3di3/NBg5UqG3di3.basis.glb
+
+oven start position
+position: [-2.0374565   0.10685313 12.678134  ] | rotation: quaternion(0.863344073295593, 0, 0.504615783691406, 0)
+oven 
+position: [-6.7329473   0.10685313  8.607847  ] | rotation: quaternion(-0.703322231769562, 0, -0.71087121963501, 0)
+
+######################
+Environment 3
+
+/Users/theo/Documents/innate2/habitat-data/hm3d_example/hm3d-example-habitat-v0.2/00861-GLAQ4DNUx5U/GLAQ4DNUx5U.basis.glb
+
+wine cellar start positon
+position: [-7.5382257 -1.5928867  2.063207 ] | rotation: quaternion(0.868682026863098, 0, -0.495370149612427, 0)
+wine cellar
+position: [-3.626789   -1.5928867   0.02133298] | rotation: quaternion(-0.999985814094543, 0, -0.00533802807331085, 0)
+
+
+TV start positon
+position: [-7.5382257 -1.5928867  2.063207 ] | rotation: quaternion(0.00533796520903707, 0, -0.999985814094543, 0)
+TV 
+position: [-9.23939   -1.5928867  8.271144 ] | rotation: quaternion(-0.263971507549286, 0, 0.964530527591705, 0)
+
+eliptic bike start positon:
+position: [-1.985898  -1.5928867  5.324498 ] | rotation: quaternion(0.0053380224853754, 0, -0.999985814094543, 0)
+eliptic bike:
+position: [-0.0211591 -1.5928867  8.322581 ] | rotation: quaternion(0.710871279239655, 0, -0.703322231769562, 0)
+
+#########################

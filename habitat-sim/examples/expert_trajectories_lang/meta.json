@@ -1,0 +1,61 @@
+{
+  "num_episodes": 7,
+  "episodes": [
+    {
+      "episode": 0,
+      "file": "episode_000000.npz",
+      "length": 11,
+      "env_index": 0,
+      "object_index": 0,
+      "instruction": "go to the laundry machine"
+    },
+    {
+      "episode": 1,
+      "file": "episode_000001.npz",
+      "length": 26,
+      "env_index": 0,
+      "object_index": 1,
+      "instruction": "go to the kitchen/living room standing lamp"
+    },
+    {
+      "episode": 2,
+      "file": "episode_000002.npz",
+      "length": 16,
+      "env_index": 0,
+      "object_index": 2,
+      "instruction": "go to the bedroom lamp"
+    },
+    {
+      "episode": 3,
+      "file": "episode_000003.npz",
+      "length": 36,
+      "env_index": 1,
+      "object_index": 0,
+      "instruction": "go to the oven"
+    },
+    {
+      "episode": 4,
+      "file": "episode_000004.npz",
+      "length": 32,
+      "env_index": 2,
+      "object_index": 0,
+      "instruction": "go to the wine cellar"
+    },
+    {
+      "episode": 5,
+      "file": "episode_000005.npz",
+      "length": 35,
+      "env_index": 2,
+      "object_index": 1,
+      "instruction": "go to the TV"
+    },
+    {
+      "episode": 6,
+      "file": "episode_000006.npz",
+      "length": 29,
+      "env_index": 2,
+      "object_index": 2,
+      "instruction": "go to the elliptic bike:"
+    }
+  ]
+}
